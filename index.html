@@ -247,6 +247,10 @@
       <span class="group-name">כברי</span>
       <a class="join-btn" href="https://chat.whatsapp.com/JcbXnMOFQoZLNxc5g6TF28" target="_blank">📲 הצטרף/י</a>
     </div>
+    <div class="group-item" data-name="כליל">
+      <span class="group-name">כליל</span>
+      <a class="join-btn" href="https://chat.whatsapp.com/Ex76OPO54P22m4ws863dso" target="_blank">📲 הצטרף/י</a>
+    </div>
     <div class="group-item" data-name="כפר מסריק">
       <span class="group-name">כפר מסריק</span>
       <a class="join-btn" href="https://chat.whatsapp.com/GSpE3ih5SZS2lIA0CHJIt6" target="_blank">📲 הצטרף/י</a>
@@ -346,9 +350,9 @@
       <span class="group-name">עצמון</span>
       <a class="join-btn" href="https://chat.whatsapp.com/EAQXtJYNz6g3kcV0qmlbrf?mode=gi_t" target="_blank">📲 הצטרף/י</a>
     </div>
-    <div class="group-item" data-name="צורית">
-      <span class="group-name">צורית</span>
-      <a class="join-btn" href="https://chat.whatsapp.com/EtuWEzJ8mHtHoT6KwnmDi8" target="_blank">📲 הצטרף/י</a>
+    <div class="group-item" data-name="צורית גילון">
+      <span class="group-name">צורית / גילון</span>
+      <a class="join-btn" href="https://chat.whatsapp.com/Jd6RLa87pTL1zftwkLf0g2" target="_blank">📲 הצטרף/י</a>
     </div>
     <div class="group-item" data-name="קורנית">
       <span class="group-name">קורנית</span>
@@ -464,6 +468,16 @@
   </div>
 </div>
 
+<div class="region" id="region-4">
+  <div class="region-header"><span>🏭</span> מקומות עבודה</div>
+  <div class="groups-grid">
+    <div class="group-item" data-name="בתי זיקוק">
+      <span class="group-name">בתי זיקוק</span>
+      <a class="join-btn" href="https://chat.whatsapp.com/C11hScMWNF9JDSaOyTgzPB" target="_blank">📲 הצטרף/י</a>
+    </div>
+  </div>
+</div>
+
 <p class="no-results" id="noResults">😕 לא נמצאו יישובים תואמים לחיפוש</p>
 
 <footer>
@@ -490,7 +504,7 @@
     });
 
     document.getElementById('noResults').style.display = visible === 0 ? 'block' : 'none';
-    document.getElementById('counter').textContent = q ? 'נמצאו ' + visible + ' קבוצות' : 'סה"כ ' + items.length + ' קבוצות ב-3 אזורים';
+    document.getElementById('counter').textContent = q ? 'נמצאו ' + visible + ' קבוצות' : 'סה"כ ' + items.length + ' קבוצות ב-' + document.querySelectorAll('.region').length + ' אזורים';
   }
 
   filterGroups();
